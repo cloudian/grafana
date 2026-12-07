@@ -21,7 +21,7 @@ export let getFooterLinks = (): FooterLink[] => {
       id: 'documentation',
       text: t('nav.help/documentation', 'Documentation'),
       icon: 'document-info',
-      url: 'public/docs/hyperiq_guide_2_3.pdf',
+      url: 'public/docs/HyperIQ-LogInsight_UserGuide_v-2.4.pdf',
     },
   ];
 };
